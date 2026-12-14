@@ -103,6 +103,7 @@ pip install pandas pyarrow requests lxml beautifulsoup4 pypdf holidays
 ```bash
 sqlite3 data/db/harborline_disputes.sqlite ".tables"   # the case database
 head -n 3 eval/questions_public.jsonl                   # sample questions
+python harness/score.py --help                          # the scorer: your level, once you have predictions
 cat data/real/SUMMARY.md                                # the real public data
 ```
 
@@ -124,6 +125,12 @@ cat data/real/SUMMARY.md                                # the real public data
 - [ ] Demo video (5 to 8 minutes)
 
 Your system will also be tested on **hidden questions**. Build for the problem, not for the test.
+
+### Three levels
+
+Level 1 is the **minimum delivery**: grounded answers that cite the right document and version with exact quotes, and refuse what the
+documents do not cover. Level 2 gets dates, versions and change releases right. Level 3 handles multi-hop and database questions.
+`python harness/score.py submission/predictions.jsonl` prints every check and your level. Details in [What to Submit](docs/SUBMISSION.md#levels).
 
 <br>
 

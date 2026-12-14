@@ -115,3 +115,7 @@ Full rules are in [What to Submit](docs/SUBMISSION.md).
 
 Your system will also be run on **hidden questions** of the same kinds.
 **Build for the problem, not for the 117 public questions.**
+
+Your target is a **level**. Level 1 (the minimum delivery) answers the plain questions with the right document, version and an exact quote,
+and refuses what is not covered. Level 2 handles as-of dates, conflicts, deadlines and the change releases. Level 3 handles multi-hop and
+database questions, and holds up on the hidden questions. `harness/score.py` prints your level; the checks are in [What to Submit](docs/SUBMISSION.md#levels).
